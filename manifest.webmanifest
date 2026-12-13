@@ -1,0 +1,26 @@
+{
+  "name": "长白云 · 新西兰新人攻略",
+  "short_name": "长白云",
+  "description": "签证入境、货币消费、交通自驾、饮食、城市景点、落地生活、安全与文化，外加地图、路线、汇率、预算和清单",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f7f5",
+  "theme_color": "#14866f",
+  "categories": ["travel", "education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "地图", "url": "./#places" },
+    { "name": "经典路线", "url": "./#places/route" },
+    { "name": "出行清单", "url": "./#tool/list" },
+    { "name": "紧急联系", "url": "./#tool/sos" }
+  ]
+}
